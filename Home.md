@@ -13,4 +13,5 @@ Welcome to the algorithm-study wiki!
 | - | - | 2015-04-03 | Chapter 4.5 |
 | 2015-04-07 | 다음 학습 계획 생각 공유 & Chapter 6.8 (CLOCKSYNC) 알고리즘 공유 | 2015-04-10 | Chapter 4.6 ~ 4.8 |
 | 2015-04-14 | Chapter 6.7 ~ 6.8 | 2015-04-17 | Chapter 5.1 ~ 5.2 |
-| 2015-04-21 | algospot : ENDIANS | 2015-04-24 | Chapter 5.3 ~ 5.4 |
+| 2015-04-21 | Chapter 6.9 ~ 7.1 | 2015-04-24 | Chapter 5.3 ~ 5.5 |
+| 2015-04-21 | Chapter 7.2 QUADTREE | 2015-04-24 | ?? |
