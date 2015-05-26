@@ -17,5 +17,5 @@ Welcome to the algorithm-study wiki!
 | 2015-04-28 | 연기 | 2015-05-01 | 근로자의 날 |
 | 2015-05-05 | 어린이날 | 2015-05-08 | - |
 | 2015-05-12 | - | 2015-05-15 | - |
-| 2015-05-19 | Chapter 7.2 QUADTREE  | 2015-05-22 | Chapter 5.3 ~ 5.5 |
-| 2015-05-26 | - | 2015-05-29 | - |
+| 2015-05-19 | Chapter 7.2 QUADTREE  | 2015-05-22 | Chapter 7.2 QUADTREE (review) |
+| 2015-05-26 | Chapter 5.3 ~ 5.5 | 2015-05-29 | Chapter 7.4 FENCE |
